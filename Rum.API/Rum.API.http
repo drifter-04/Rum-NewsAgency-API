@@ -1,0 +1,6 @@
+@Rum.API_HostAddress = http://localhost:5255
+
+GET {{Rum.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
